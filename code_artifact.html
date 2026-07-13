@@ -71,10 +71,10 @@
 <body class="selection:bg-butter selection:text-charcoal">
 
 <!-- Cute Floating Navigation Bar -->
-<nav class="fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[90%] max-w-4xl bg-charcoal/95 backdrop-blur-md text-cream px-6 py-3.5 rounded-full shadow-2xl flex justify-between items-center border border-butter/20">
-    <div class="flex items-center gap-2">
+<nav class="fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[92%] max-w-4xl bg-charcoal/95 backdrop-blur-md text-cream px-4 md:px-6 py-2.5 md:py-3.5 rounded-full shadow-2xl flex justify-between items-center border border-butter/20">
+    <div class="flex items-center gap-1.5 md:gap-2">
         <!-- SVG Tiny Black Cat Logo -->
-        <svg class="w-8 h-8" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg class="w-6 h-6 md:w-8 md:h-8" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
             <ellipse cx="50" cy="55" rx="35" ry="30" fill="#2C2C2C"/>
             <polygon points="25,35 15,10 40,25" fill="#2C2C2C" />
             <polygon points="75,35 85,10 60,25" fill="#2C2C2C" />
@@ -84,7 +84,7 @@
             <ellipse cx="65" cy="50" rx="2" ry="4" fill="black"/>
             <path d="M46,62 Q50,65 54,62" stroke="#F5F2EB" stroke-width="3" stroke-linecap="round"/>
         </svg>
-        <span class="font-display font-bold text-xl tracking-wider text-butter">NERO</span>
+        <span class="font-display font-bold text-lg md:text-xl tracking-wider text-butter">NERO</span>
     </div>
     <div class="hidden md:flex items-center gap-6 font-medium text-sm">
         <a href="#hero" class="hover:text-butter transition-colors">홈</a>
@@ -94,7 +94,7 @@
         <a href="#contact" class="hover:text-butter transition-colors">방명록</a>
     </div>
     <div>
-        <a href="#contact" class="bg-butter text-charcoal font-bold px-4 py-2 rounded-full text-xs hover:bg-white hover:scale-105 transition-all shadow-md">
+        <a href="#contact" class="bg-butter text-charcoal font-bold px-3.5 py-1.5 md:px-4 md:py-2 rounded-full text-[10px] md:text-xs hover:bg-white hover:scale-105 transition-all shadow-md">
             츄르 던져주기 🍖
         </a>
     </div>
@@ -150,7 +150,7 @@
             </div>
             
             <!-- Click Bubble Indicator -->
-            <div class="absolute -top-4 -right-4 bg-charcoal text-butter text-xs font-bold px-3 py-1.5 rounded-full shadow-lg animate-bounce select-none border border-butter">
+            <div class="absolute -top-4 right-0 bg-charcoal text-butter text-[10px] md:text-xs font-bold px-2.5 py-1.5 rounded-full shadow-lg animate-bounce select-none border border-butter">
                 터치해서 꺼내보기! 👉
             </div>
         </div>
@@ -257,7 +257,7 @@
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
         
         <!-- CARD 1: 청소기 공포증 -->
-        <div onclick="triggerCharmAction('vacuum')" class="bg-cream p-6 rounded-3xl border-4 border-charcoal hover:shadow-[8px_8px_0px_0px_#2C2C2C] hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col justify-between group h-80 relative overflow-hidden">
+        <div onclick="triggerCharmAction('vacuum')" class="bg-cream p-6 rounded-3xl border-4 border-charcoal hover:shadow-[8px_8px_0px_0px_#2C2C2C] hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col justify-between group min-h-[20rem] relative overflow-hidden">
             <div>
                 <div class="text-3xl mb-4">🤫</div>
                 <h3 class="text-xl font-extrabold text-charcoal mb-2">청소기 공포증</h3>
@@ -265,7 +265,7 @@
                     청소기 전원 버튼 누르는 소리만 나도 쏜살같이 소파 뒤로 슬라이딩! 평화주의자(?) 다운 발빠른 위기 탈출 능력.
                 </p>
             </div>
-            <div class="mt-4 flex justify-between items-center z-10">
+            <div class="mt-6 flex justify-between items-center z-10">
                 <span class="text-[10px] bg-charcoal text-butter px-2.5 py-1 rounded-full font-bold">겁쟁이 매력</span>
                 <span class="text-xs font-bold text-charcoal/60 group-hover:text-charcoal transition-colors">클릭해 보기 🔊</span>
             </div>
@@ -277,7 +277,7 @@
         </div>
 
         <!-- CARD 2: 손톱 관리 거부 -->
-        <div onclick="triggerCharmAction('nails')" class="bg-cream p-6 rounded-3xl border-4 border-charcoal hover:shadow-[8px_8px_0px_0px_#2C2C2C] hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col justify-between group h-80 relative overflow-hidden">
+        <div onclick="triggerCharmAction('nails')" class="bg-cream p-6 rounded-3xl border-4 border-charcoal hover:shadow-[8px_8px_0px_0px_#2C2C2C] hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col justify-between group min-h-[20rem] relative overflow-hidden">
             <div>
                 <div class="text-3xl mb-4">💅</div>
                 <h3 class="text-xl font-extrabold text-charcoal mb-2">발톱 관리 거부</h3>
@@ -285,7 +285,7 @@
                     발톱만 깎으려 하면 발가락에 온 힘을 주어 쫙 펴는 강렬한 저항 의지. 단 한 발가락도 허락할 수 없다냥!
                 </p>
             </div>
-            <div class="mt-4 flex justify-between items-center z-10">
+            <div class="mt-6 flex justify-between items-center z-10">
                 <span class="text-[10px] bg-charcoal text-butter px-2.5 py-1 rounded-full font-bold">고집쟁이 매력</span>
                 <span class="text-xs font-bold text-charcoal/60 group-hover:text-charcoal transition-colors">꾹 만져보기 👋</span>
             </div>
@@ -297,7 +297,7 @@
         </div>
 
         <!-- CARD 3: 인간 껌딱지 -->
-        <div onclick="triggerCharmAction('cuddle')" class="bg-cream p-6 rounded-3xl border-4 border-charcoal hover:shadow-[8px_8px_0px_0px_#2C2C2C] hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col justify-between group h-80 relative overflow-hidden">
+        <div onclick="triggerCharmAction('cuddle')" class="bg-cream p-6 rounded-3xl border-4 border-charcoal hover:shadow-[8px_8px_0px_0px_#2C2C2C] hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col justify-between group min-h-[20rem] relative overflow-hidden">
             <div>
                 <div class="text-3xl mb-4">🛌</div>
                 <h3 class="text-xl font-extrabold text-charcoal mb-2">인간 껌딱지</h3>
@@ -305,7 +305,7 @@
                     낮에는 시크하지만, 잠잘 때만큼은 베개 절반을 당당히 점령하고 집사 뺨에 보드라운 털을 맞댄 채 골골거리는 다정한 동침러.
                 </p>
             </div>
-            <div class="mt-4 flex justify-between items-center z-10">
+            <div class="mt-6 flex justify-between items-center z-10">
                 <span class="text-[10px] bg-charcoal text-butter px-2.5 py-1 rounded-full font-bold">동침 선호</span>
                 <span class="text-xs font-bold text-charcoal/60 group-hover:text-charcoal transition-colors">온도 켜기 🔥</span>
             </div>
@@ -317,7 +317,7 @@
         </div>
 
         <!-- CARD 4: 안아주기 2분 제한 -->
-        <div onclick="scrollToSection('interact')" class="bg-cream p-6 rounded-3xl border-4 border-charcoal hover:shadow-[8px_8px_0px_0px_#2C2C2C] hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col justify-between group h-80 relative overflow-hidden">
+        <div onclick="scrollToSection('interact')" class="bg-cream p-6 rounded-3xl border-4 border-charcoal hover:shadow-[8px_8px_0px_0px_#2C2C2C] hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col justify-between group min-h-[20rem] relative overflow-hidden">
             <div>
                 <div class="text-3xl mb-4">⏳</div>
                 <h3 class="text-xl font-extrabold text-charcoal mb-2">안아주기 2분 제한</h3>
@@ -325,7 +325,7 @@
                     안아주는 건 좋지만 정확히 2분이 경과하면 세상에서 가장 억울하고 가녀린 소리로 '응애-' 울며 내려달라고 호소하는 칼 같은 엉뚱함.
                 </p>
             </div>
-            <div class="mt-4 flex justify-between items-center z-10">
+            <div class="mt-6 flex justify-between items-center z-10">
                 <span class="text-[10px] bg-charcoal text-butter px-2.5 py-1 rounded-full font-bold">2분 칼퇴근</span>
                 <span class="text-xs font-bold text-charcoal/60 group-hover:text-charcoal transition-colors">타이머 작동 ⏱️</span>
             </div>
@@ -347,12 +347,12 @@
 
         <!-- Tabbed Widgets Container -->
         <div class="bg-cream rounded-3xl border-4 border-charcoal shadow-2xl p-6 md:p-8">
-            <!-- Tabs Menu -->
-            <div class="flex justify-center border-b-2 border-charcoal pb-4 mb-6 gap-2">
-                <button onclick="switchTab('hug-timer')" id="btn-hug-timer" class="tab-btn active-tab bg-charcoal text-butter font-extrabold px-4 py-2.5 rounded-2xl text-xs md:text-sm hover:scale-102 transition-transform">
+            <!-- Tabs Menu (Responsive layout changes to vertical stacking on tiny screens) -->
+            <div class="flex flex-col sm:flex-row justify-center border-b-2 border-charcoal pb-4 mb-6 gap-2">
+                <button onclick="switchTab('hug-timer')" id="btn-hug-timer" class="tab-btn active-tab bg-charcoal text-butter font-extrabold px-4 py-2.5 rounded-2xl text-xs md:text-sm hover:scale-102 transition-transform w-full sm:w-auto">
                     ⏳ 안아주기 2분 제한 타이머
                 </button>
-                <button onclick="switchTab('vacuum-game')" id="btn-vacuum-game" class="tab-btn bg-charcoal/10 text-charcoal font-bold px-4 py-2.5 rounded-2xl text-xs md:text-sm hover:bg-charcoal/20 hover:scale-102 transition-transform">
+                <button onclick="switchTab('vacuum-game')" id="btn-vacuum-game" class="tab-btn bg-charcoal/10 text-charcoal font-bold px-4 py-2.5 rounded-2xl text-xs md:text-sm hover:bg-charcoal/20 hover:scale-102 transition-transform w-full sm:w-auto">
                     🧹 청소기 피하기 (미니게임)
                 </button>
             </div>
@@ -555,181 +555,195 @@
 </div>
 
 <script>
-    // --- Helper Functions ---
+    // --- Global Helper & UI States ---
+    let toastTimeout = null;
+
+    // Toast message function
+    function showToast(message) {
+        const toast = document.getElementById('toast-message');
+        const toastText = document.getElementById('toast-text');
+        if (!toast || !toastText) return;
+
+        toastText.innerText = message;
+        
+        // Show element (remove translation, change opacity and remove pointer disable)
+        toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+        toast.classList.add('translate-y-0', 'opacity-100');
+
+        // Clear previous timeout to prevent early hiding
+        if (toastTimeout) {
+            clearTimeout(toastTimeout);
+        }
+
+        // Auto hide after 3 seconds
+        toastTimeout = setTimeout(() => {
+            toast.classList.remove('translate-y-0', 'opacity-100');
+            toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+        }, 3000);
+    }
+
     function scrollToSection(id) {
         document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
     }
 
-    // Custom Toast Notification System
-    function showToast(text) {
-        const toast = document.getElementById('toast-message');
-        const toastText = document.getElementById('toast-text');
-        toastText.innerText = text;
-        
-        toast.classList.remove('translate-y-24', 'opacity-0');
-        toast.classList.add('translate-y-0', 'opacity-100');
-        
-        setTimeout(() => {
-            toast.classList.remove('translate-y-0', 'opacity-100');
-            toast.classList.add('translate-y-24', 'opacity-0');
-        }, 3000);
-    }
-
-    // --- Hero Cat Interactive Blinking ---
-    let peeking = true;
+    // --- Hero Cat Click/Hide interaction ---
     function toggleNeroHide() {
         const peeker = document.getElementById('nero-peeker');
-        if (peeking) {
-            // Hide
-            peeker.style.transform = 'translateY(100px)';
-            peeking = false;
-            showToast("네로가 옷더미 속에 쏙 숨어버렸어요! 🫣");
+        if (!peeker) return;
+        
+        if (peeker.classList.contains('translate-y-6')) {
+            // Pull cat out of clothes
+            peeker.classList.remove('translate-y-6');
+            peeker.classList.add('-translate-y-10');
+            showToast("야옹! 옷더미에서 네로가 고개를 쏙 내밀었습니다! 🐈‍⬛");
         } else {
-            // Unhide
-            peeker.style.transform = 'translateY(24px)';
-            peeking = true;
-            showToast("네로가 얼굴을 빼꼼 내밀었습니다! 🐈‍⬛");
+            // Hide back inside clothes
+            peeker.classList.remove('-translate-y-10');
+            peeker.classList.add('translate-y-6');
+            showToast("부끄럽다냥... 다시 옷더미 속에 안전하게 들어갔습니다. 👕");
         }
     }
 
-    // Blinking eye simulation
-    setInterval(() => {
-        const pupilL = document.getElementById('pupil-l');
-        const pupilR = document.getElementById('pupil-r');
-        if (pupilL && pupilR) {
-            pupilL.style.transform = 'scaleY(0.1)';
-            pupilR.style.transform = 'scaleY(0.1)';
-            setTimeout(() => {
-                pupilL.style.transform = 'scaleY(1)';
-                pupilR.style.transform = 'scaleY(1)';
-            }, 150);
-        }
-    }, 4000);
-
-    // --- Charm Cards Interaction ---
+    // --- Charm Cards Triggers ---
     function triggerCharmAction(charm) {
+        const overlay = document.getElementById(`${charm}-overlay`);
+        if (!overlay) return;
+        
+        overlay.classList.remove('opacity-0');
+        overlay.classList.add('opacity-100');
+
         if (charm === 'vacuum') {
-            const overlay = document.getElementById('vacuum-overlay');
-            overlay.style.opacity = '1';
-            overlay.style.pointerEvents = 'auto';
-            setTimeout(() => {
-                overlay.style.opacity = '0';
-                overlay.style.pointerEvents = 'none';
-            }, 2500);
-            showToast("슈우웅 소리에 네로가 깜짝 놀랐어요!");
+            showToast("🧹 슈우웅! 청소기 소리에 놀란 네로가 소파 뒤로 쏙 대피했습니다!");
         } else if (charm === 'nails') {
-            const overlay = document.getElementById('nails-overlay');
-            overlay.style.opacity = '1';
-            overlay.style.pointerEvents = 'auto';
-            setTimeout(() => {
-                overlay.style.opacity = '0';
-                overlay.style.pointerEvents = 'none';
-            }, 2500);
-            showToast("쫘아악! 발톱깎이는 절대 사절이라냥!");
+            showToast("🐾 쫘아악! 네로가 발가락에 온 힘을 주며 완강히 저항합니다!");
         } else if (charm === 'cuddle') {
-            const overlay = document.getElementById('cuddle-overlay');
-            overlay.style.opacity = '1';
-            overlay.style.pointerEvents = 'auto';
-            setTimeout(() => {
-                overlay.style.opacity = '0';
-                overlay.style.pointerEvents = 'none';
-            }, 2500);
-            showToast("골골골... 고양이 테라피 시작!");
+            showToast("💤 골골골... 집사 품에 녹아들어 따끈함과 행복이 충전 중입니다.");
         }
+
+        // Return overlay to transparent after some time
+        setTimeout(() => {
+            overlay.classList.remove('opacity-100');
+            overlay.classList.add('opacity-0');
+        }, 2500);
     }
 
-    // --- Interactive Playground Tabs ---
+    // --- Playground Tabs switching ---
     function switchTab(tabId) {
-        document.querySelectorAll('.tab-btn').forEach(btn => {
-            btn.classList.remove('active-tab', 'bg-charcoal', 'text-butter');
-            btn.classList.add('bg-charcoal/10', 'text-charcoal');
-        });
+        // Hide all panes
         document.querySelectorAll('.tab-pane').forEach(pane => {
             pane.classList.add('hidden');
             pane.classList.remove('block');
         });
+        
+        // Show target tab pane
+        const activePane = document.getElementById(`tab-content-${tabId}`);
+        if (activePane) {
+            activePane.classList.remove('hidden');
+            activePane.classList.add('block');
+        }
 
-        if (tabId === 'hug-timer') {
-            document.getElementById('btn-hug-timer').classList.add('active-tab', 'bg-charcoal', 'text-butter');
-            document.getElementById('btn-hug-timer').classList.remove('bg-charcoal/10', 'text-charcoal');
-            document.getElementById('tab-content-hug-timer').classList.remove('hidden');
-            document.getElementById('tab-content-hug-timer').classList.add('block');
-        } else {
-            document.getElementById('btn-vacuum-game').classList.add('active-tab', 'bg-charcoal', 'text-butter');
-            document.getElementById('btn-vacuum-game').classList.remove('bg-charcoal/10', 'text-charcoal');
-            document.getElementById('tab-content-vacuum-game').classList.remove('hidden');
-            document.getElementById('tab-content-vacuum-game').classList.add('block');
-            initGame();
+        // Reset all buttons visual state
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.classList.remove('active-tab', 'bg-charcoal', 'text-butter');
+            btn.classList.add('bg-charcoal/10', 'text-charcoal');
+        });
+
+        // Set active button style
+        const activeBtn = document.getElementById(`btn-${tabId}`);
+        if (activeBtn) {
+            activeBtn.classList.add('active-tab', 'bg-charcoal', 'text-butter');
+            activeBtn.classList.remove('bg-charcoal/10', 'text-charcoal');
+        }
+
+        // Special init for Mini game canvas if tab is chosen
+        if (tabId === 'vacuum-game') {
+            setTimeout(() => {
+                initGame();
+            }, 50);
         }
     }
 
     // --- 2-Minute Hug Timer Logic ---
     let timerInterval = null;
-    let timerSeconds = 120; // 2 minutes
-    let timerMultiplier = 1; // Speed factor (12 for fast preview)
+    let timerSpeed = 1; // Speed multiplier (1 for real, 12 for fast 10s test)
+    let totalSeconds = 120; // 2 minutes in seconds
 
     function setTimerSpeed(speed) {
-        timerMultiplier = speed;
-        document.getElementById('speed-1').className = (speed === 1) 
-            ? 'px-2.5 py-1 rounded-md bg-charcoal text-cream' 
-            : 'px-2.5 py-1 rounded-md bg-white hover:bg-clay';
-        document.getElementById('speed-12').className = (speed === 12) 
-            ? 'px-2.5 py-1 rounded-md bg-charcoal text-cream' 
-            : 'px-2.5 py-1 rounded-md bg-white hover:bg-clay';
-        resetHugTimer();
+        timerSpeed = speed;
+        const speed1 = document.getElementById('speed-1');
+        const speed12 = document.getElementById('speed-12');
+        if (!speed1 || !speed12) return;
+
+        if (speed === 1) {
+            speed1.className = "px-2.5 py-1 rounded-md bg-charcoal text-cream";
+            speed12.className = "px-2.5 py-1 rounded-md bg-white hover:bg-clay text-charcoal";
+        } else {
+            speed1.className = "px-2.5 py-1 rounded-md bg-white hover:bg-clay text-charcoal";
+            speed12.className = "px-2.5 py-1 rounded-md bg-charcoal text-cream";
+        }
+        
+        // Restart dynamic speed if timer is currently running
+        if (timerInterval) {
+            startHugTimer();
+        }
     }
 
-    function updateTimerUI() {
-        const mins = Math.floor(timerSeconds / 60);
-        const secs = timerSeconds % 60;
-        document.getElementById('timer-min').innerText = String(mins).padStart(2, '0');
-        document.getElementById('timer-sec').innerText = String(secs).padStart(2, '0');
+    function updateTimerDisplay() {
+        const displayMin = document.getElementById('timer-min');
+        const displaySec = document.getElementById('timer-sec');
+        if (!displayMin || !displaySec) return;
+
+        const minutes = Math.floor(totalSeconds / 60);
+        const seconds = totalSeconds % 60;
+        
+        displayMin.textContent = String(minutes).padStart(2, '0');
+        displaySec.textContent = String(seconds).padStart(2, '0');
     }
 
     function startHugTimer() {
-        if (timerInterval) return;
+        if (timerInterval) {
+            clearInterval(timerInterval);
+        }
 
-        showToast("네로를 안아 올렸습니다! 타이머 작동 시작.");
-        document.getElementById('btn-start-hug').innerText = "🤗 꼬옥 안아주는 중...";
-        document.getElementById('btn-start-hug').disabled = true;
-        document.getElementById('btn-stop-hug').disabled = false;
-        
-        const catMouth = document.getElementById('hug-cat-mouth');
+        const btnStart = document.getElementById('btn-start-hug');
+        const btnStop = document.getElementById('btn-stop-hug');
         const statusText = document.getElementById('hug-status-text');
+        const catMouth = document.getElementById('hug-cat-mouth');
 
-        statusText.innerText = "❤️ 네로가 골골거리며 편안해합니다.";
-        statusText.className = "mt-4 text-sm font-extrabold text-charcoal bg-rose-200 px-4 py-1.5 rounded-full shadow-sm text-center";
+        if (btnStart) btnStart.disabled = true;
+        if (btnStop) btnStop.disabled = false;
+        
+        if (statusText) statusText.textContent = "네로가 집사 품에 꼭 안겼습니다... 🥰";
+        if (catMouth) catMouth.setAttribute('d', 'M45,55 Q50,58 55,55'); // Sweet smiling face
 
         timerInterval = setInterval(() => {
-            timerSeconds -= 1;
-            if (timerSeconds <= 0) {
-                timerSeconds = 0;
-                updateTimerUI();
+            totalSeconds -= 1;
+            if (totalSeconds < 0) totalSeconds = 0;
+            
+            updateTimerDisplay();
+
+            // Interactive state change alerts depending on remaining time
+            if (totalSeconds === 60 && statusText) {
+                statusText.textContent = "1분 경과! 네로가 꼬리를 탁탁- 바닥에 부딪치기 시작합니다... 🤨";
+            } else if (totalSeconds === 20 && statusText) {
+                statusText.textContent = "20초 남음! 주의하십시오, 네로의 눈동자가 조금씩 흔들립니다! ⚠️";
+                if (catMouth) catMouth.setAttribute('d', 'M45,58 Q50,55 55,58'); // Nervous mouth
+            }
+
+            if (totalSeconds <= 0) {
                 clearInterval(timerInterval);
                 timerInterval = null;
-
-                // 2 Minutes completed! Nero protests
-                catMouth.setAttribute('d', 'M40,55 L60,55'); // Flat mouth
-                statusText.innerText = "😭 2분 돌파! 응애- 나 내려줘라냥!!";
-                statusText.className = "mt-4 text-sm font-extrabold text-rose-800 bg-rose-100 border-2 border-rose-800 px-4 py-1.5 rounded-full shadow-sm text-center animate-bounce";
-                showToast("⏱️ 안아주기 제한시간이 초과되어 네로가 탈출을 시도합니다!");
                 
-                document.getElementById('btn-start-hug').innerText = "🔄 다시 안아주기";
-                document.getElementById('btn-start-hug').disabled = false;
-                document.getElementById('btn-stop-hug').disabled = true;
-            } else {
-                updateTimerUI();
-
-                // Dynamic funny warnings as time goes on
-                if (timerSeconds === 90) {
-                    statusText.innerText = "⚠️ 조금씩 꼬리가 실룩거리기 시작합니다.";
-                } else if (timerSeconds === 60) {
-                    statusText.innerText = "⚠️ 꼬리 템포가 빨라집니다. 눈동자가 흔들려요.";
-                } else if (timerSeconds === 30) {
-                    statusText.innerText = "🚨 위험 단계! 탈출을 설계 중입니다.";
-                }
+                if (statusText) statusText.textContent = "😿 '응애-' 가냘픈 소리를 내며 네로가 품을 빠져나갔습니다!";
+                if (catMouth) catMouth.setAttribute('d', 'M45,60 L55,60'); // Straight neutral face
+                showToast("⏳ 정확히 2분이 지나 네로가 퇴근을 선언했습니다!");
+                
+                if (btnStop) btnStop.disabled = true;
+                setTimeout(() => {
+                    resetHugTimer();
+                }, 3500);
             }
-        }, 1000 / timerMultiplier);
+        }, 1000 / timerSpeed);
     }
 
     function stopHugTimer() {
@@ -737,19 +751,30 @@
             clearInterval(timerInterval);
             timerInterval = null;
         }
-        showToast("안전하게 바닥에 내려놓았습니다. 휴우-");
+        showToast("안전하게 네로를 바닥에 내려놓았습니다. 네로가 만족스러운 듯 하품을 합니다. 🕊️");
         resetHugTimer();
     }
 
     function resetHugTimer() {
-        timerSeconds = 120;
-        updateTimerUI();
-        document.getElementById('btn-start-hug').innerText = "🤗 꽉 안아주기 시작";
-        document.getElementById('btn-start-hug').disabled = false;
-        document.getElementById('btn-stop-hug').disabled = true;
-        document.getElementById('hug-status-text').innerText = "안을 준비가 완료되었습니다! 🤗";
-        document.getElementById('hug-status-text').className = "mt-4 text-sm font-extrabold text-charcoal bg-butter px-4 py-1.5 rounded-full shadow-sm text-center";
-        document.getElementById('hug-cat-mouth').setAttribute('d', 'M45,55 Q50,58 55,55');
+        if (timerInterval) {
+            clearInterval(timerInterval);
+            timerInterval = null;
+        }
+        totalSeconds = 120;
+        updateTimerDisplay();
+
+        const btnStart = document.getElementById('btn-start-hug');
+        const btnStop = document.getElementById('btn-stop-hug');
+        const statusText = document.getElementById('hug-status-text');
+        const catMouth = document.getElementById('hug-cat-mouth');
+
+        if (btnStart) {
+            btnStart.disabled = false;
+            btnStart.classList.remove('opacity-50');
+        }
+        if (btnStop) btnStop.disabled = true;
+        if (statusText) statusText.textContent = "안을 준비가 완료되었습니다! 🤗";
+        if (catMouth) catMouth.setAttribute('d', 'M45,55 Q50,58 55,55');
     }
 
     // --- Avoid Vacuum Mini-Game Logic ---
@@ -768,13 +793,31 @@
         if (!canvas) return;
         ctx = canvas.getContext('2d');
         
-        // Match actual CSS container sizes
-        canvas.width = canvas.parentElement.clientWidth;
-        canvas.height = canvas.parentElement.clientHeight;
+        // Match actual CSS container sizes on initialization
+        resizeCanvas();
         
         playerX = canvas.width / 2 - playerWidth / 2;
         drawInitialState();
     }
+
+    // Handles layout orientation/browser size changes smoothly
+    function resizeCanvas() {
+        if (!canvas) return;
+        canvas.width = canvas.parentElement.clientWidth;
+        canvas.height = canvas.parentElement.clientHeight;
+        if (playerX > canvas.width - playerWidth) {
+            playerX = canvas.width - playerWidth;
+        }
+    }
+
+    window.addEventListener('resize', () => {
+        if (canvas) {
+            resizeCanvas();
+            if (!gameActive) {
+                drawInitialState();
+            }
+        }
+    });
 
     function drawInitialState() {
         ctx.clearRect(0, 0, canvas.width, canvas.height);
